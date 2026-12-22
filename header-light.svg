@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1056 180">
+<title>Soraia Soares, drawn on a contribution graph that goes from design to code</title>
+<style>
+.name use {fill:#4646d2;animation:on .6s ease-out backwards}
+.idle path {fill:#dcd6fb;animation:idle 6s ease-in-out infinite}
+text {font:500 20px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;fill:#59636e}
+@keyframes on {0% {fill:#ebedf0} 50% {fill:#b1b1ec}}
+@keyframes idle {50% {fill:#ebedf0}}
+@media (prefers-reduced-motion:reduce) {* {animation:none!important}}
+</style>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path fill="#ebedf0" d="M0 0h16v16h-16z"/></pattern>
+<path id="S" d="M0 0h16v16h-16zM20 0h16v16h-16zM40 0h16v16h-16zM0 20h16v16h-16zM0 40h16v16h-16zM20 40h16v16h-16zM40 40h16v16h-16zM40 60h16v16h-16zM0 80h16v16h-16zM20 80h16v16h-16zM40 80h16v16h-16z"/>
+<path id="O" d="M0 0h16v16h-16zM20 0h16v16h-16zM40 0h16v16h-16zM0 20h16v16h-16zM40 20h16v16h-16zM0 40h16v16h-16zM40 40h16v16h-16zM0 60h16v16h-16zM40 60h16v16h-16zM0 80h16v16h-16zM20 80h16v16h-16zM40 80h16v16h-16z"/>
+<path id="R" d="M0 0h16v16h-16zM20 0h16v16h-16zM0 20h16v16h-16zM40 20h16v16h-16zM0 40h16v16h-16zM20 40h16v16h-16zM0 60h16v16h-16zM40 60h16v16h-16zM0 80h16v16h-16zM40 80h16v16h-16z"/>
+<path id="A" d="M0 0h16v16h-16zM20 0h16v16h-16zM40 0h16v16h-16zM0 20h16v16h-16zM40 20h16v16h-16zM0 40h16v16h-16zM20 40h16v16h-16zM40 40h16v16h-16zM0 60h16v16h-16zM40 60h16v16h-16zM0 80h16v16h-16zM40 80h16v16h-16z"/>
+<path id="I" d="M0 0h16v16h-16zM0 20h16v16h-16zM0 40h16v16h-16zM0 60h16v16h-16zM0 80h16v16h-16z"/>
+<path id="E" d="M0 0h16v16h-16zM20 0h16v16h-16zM40 0h16v16h-16zM0 20h16v16h-16zM0 40h16v16h-16zM20 40h16v16h-16zM0 60h16v16h-16zM0 80h16v16h-16zM20 80h16v16h-16zM40 80h16v16h-16z"/>
+</defs>
+<path fill="url(#grid)" d="M0 0h1056v136H0z"/>
+<g class="idle">
+<path d="M0 80h16v16h-16zM1040 20h16v16h-16z"/>
+<path style="animation-delay:-2s" d="M20 0h16v16h-16zM1020 100h16v16h-16z"/>
+<path style="animation-delay:-4s" d="M440 120h16v16h-16zM700 0h16v16h-16z"/>
+</g>
+<g class="name">
+<use href="#S" x="60" y="20" style="animation-delay:0.30s"/>
+<use href="#O" x="140" y="20" style="animation-delay:0.42s"/>
+<use href="#R" x="220" y="20" style="animation-delay:0.54s"/>
+<use href="#A" x="300" y="20" style="animation-delay:0.66s"/>
+<use href="#I" x="380" y="20" style="animation-delay:0.78s"/>
+<use href="#A" x="420" y="20" style="animation-delay:0.90s"/>
+<use href="#S" x="540" y="20" style="animation-delay:1.02s"/>
+<use href="#O" x="620" y="20" style="animation-delay:1.14s"/>
+<use href="#A" x="700" y="20" style="animation-delay:1.26s"/>
+<use href="#R" x="780" y="20" style="animation-delay:1.38s"/>
+<use href="#E" x="860" y="20" style="animation-delay:1.50s"/>
+<use href="#S" x="940" y="20" style="animation-delay:1.62s"/>
+</g>
+<path fill="#ebedf0" d="M896 156h16v16h-16z"/>
+<path fill="#dcd6fb" d="M916 156h16v16h-16z"/>
+<path fill="#b1b1ec" d="M936 156h16v16h-16z"/>
+<path fill="#7e7ee0" d="M956 156h16v16h-16z"/>
+<path fill="#4646d2" d="M976 156h16v16h-16z"/>
+<text x="886" y="171" text-anchor="end">Design</text>
+<text x="1056" y="171" text-anchor="end">Code</text>
+</svg>
